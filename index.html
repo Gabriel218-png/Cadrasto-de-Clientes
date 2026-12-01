@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Cadastro de Clientes</title>
+    <link rel="stylesheet" href="../CSS/style.css">
+    <script src="../JS/script.js" defer></script>
+</head>
+<body>
+    <h1>Cadastro de Clientes</h1>
+    <p>
+        Gerencie sua base de contatos de forma simples e centralizada. Com o módulo de Cadastro de Clientes, 
+        você registra novos perfis com agilidade, consulta dados detalhados, atualiza informações cadastrais 
+        e exclui registros inativos. Mantenha tudo organizado e seguro para otimizar o atendimento e melhorar 
+        os resultados do seu negócio todos os dias.
+    </p>
+
+    <label for="nome">Nome do Cliente:</label>
+    <input type="text" id="nome" placeholder="Ex: Maria Silva">
+
+    <label for="contato">Contato (E-mail ou Telefone):</label>
+    <input type="text" id="contato" placeholder="Ex: (79) 99999-9999">
+
+    <button onclick="cadastrar()">Cadastrar Cliente</button>
+
+    <h3>Clientes Cadastrados</h3>
+    <table border="1" width="100%" id="tabela">
+        <tr>
+            <th>Nome</th>
+            <th>Contato</th>
+            <th>Ações</th>
+        </tr>
+        <tr>
+            <td>Valdenilson</td>
+            <td>valdenilson@email.com</td>
+            <td>
+                <button onclick="editar(this)">Editar</button>
+                <button onclick="excluir(this)">Excluir</button>
+            </td>
+        </tr>
+        <tr>
+            <td>Gabriel</td>
+            <td>gabriel@email.com</td>
+            <td>
+                <button onclick="editar(this)">Editar</button>
+                <button onclick="excluir(this)">Excluir</button>
+            </td>
+        </tr>
+        <tr>
+            <td>Fernando</td>
+            <td>fernando@email.com</td>
+            <td>
+                <button onclick="editar(this)">Editar</button>
+                <button onclick="excluir(this)">Excluir</button>
+            </td>
+        </tr>
+    </table>
+
+</body>
+</html>
